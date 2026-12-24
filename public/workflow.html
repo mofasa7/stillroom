@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Esthete Atelier — Workflow notes</title
+  ><style>
+    body {
+      background: #756960;
+      color: #fff4ed;
+      font:
+        16px/1.8 system-ui,
+        sans-serif;
+      max-width: 760px;
+      margin: 60px auto;
+      padding: 0 24px;
+    }
+    a {
+      color: #fff4ed;
+    }
+    h1 {
+      font-weight: 500;
+      font-size: 40px;
+      letter-spacing: -1.5px;
+    }
+    h2 {
+      font-size: 21px;
+      margin-top: 32px;
+    }
+    p,
+    li {
+      color: #fff4ed;
+    }
+    code {
+      background: #30272e;
+      padding: 3px 6px;
+      border-radius: 3px;
+      overflow-wrap: anywhere;
+    }
+    small {
+      color: #fff4ed;
+    }</style
+  ><a href="/">← Back to Esthete Atelier</a>
+  <h1>A note on your workflow.</h1>
+  <small>LOCAL MEDIA · SDR COLOR · NONDESTRUCTIVE ADJUSTMENTS</small>
+  <h2>Start with your footage.</h2>
+  <p>
+    Open or drop an SDR video, JPEG, PNG, or WebP. Use the included motion study to try the
+    controls. Play with Space, scrub the timeline, or step with the arrow keys when focus is outside
+    a control. Press F for a larger, distraction-free preview. Use the Light, Color, Mixer, and
+    Curve buttons to jump to an adjustment section. Click the reset arrow beside a changed value or
+    double-click a slider to reset it. Save adjustments to keep a separate JSON recipe; reloading
+    the app does not automatically retain your grade.
+  </p>
+  <h2>Compare, then finish.</h2>
+  <p>
+    Original and Edited show the same frame. The split-view handle can be dragged or moved with
+    arrow keys. Preview resolution only changes preview performance; exports use original display
+    dimensions unless you choose a smaller size. Zoom is relative to the fitted image. Drag to pan
+    and choose Fit to reset.
+  </p>
+  <h2>Your sound stays with the picture.</h2>
+  <p>
+    Export processes the source independently, one frame at a time, retaining variable frame timing
+    and all selected source audio tracks. It runs as fast as your device allows. MP4/H.264 is
+    preferred, with WebM as the automatic alternative. Actual video and audio codec support is
+    checked on your device; unsupported audio produces an error instead of a silent file. MP4 may
+    contain preserved Opus audio and is fragmented, which some older players cannot open.
+  </p>
+  <h2>Use Chrome or Edge for export.</h2>
+  <p>
+    For an iPhone video with AAC and APAC spatial audio, the editor selects
+    <strong>Standard audio · AAC (recommended)</strong>. Export keeps the ordinary soundtrack in
+    sync. The dialog explains that the separate APAC spatial track is not included; the unavailable
+    all-tracks option is disabled. If no soundtrack can be read, export is blocked instead of making
+    a silent file. Changing the container or using the Chrome companion does not add an APAC
+    decoder.
+  </p>
+  <p>
+    Export requires WebCodecs, WebGL2, and writable browser storage. Current desktop Chrome was
+    tested on Windows. Browser, operating system, and hardware affect codec availability. HTTPS or
+    localhost is required. Private browsing or restricted storage settings can prevent export.
+    Export temporarily writes to this site's local browser storage; cancellation removes the partial
+    file. A crashed tab can leave temporary data that you can remove by clearing site storage.
+  </p>
+  <h2>A local alternative.</h2>
+  <p>
+    If your browser lacks export support, save the grade and use the project's local Chrome
+    companion. With Node.js, project dependencies, and Google Chrome installed, run:
+  </p>
+  <p><code>npm run export:local -- "input.mp4" "esthete-grade.json" "output-folder"</code></p>
+  <p>
+    The companion uses local Chrome and the same grading engine. It does not upload files or add
+    codecs Chrome cannot decode.
+  </p>
+  <h2>Standard dynamic range, intentionally.</h2>
+  <p>
+    Lighting now uses smooth tonal transitions, with separate highlight/shadow and white/black point
+    adjustments. Positive Tint adds magenta. Color intensity uses perceptual lightness and hue
+    preservation, with gradual saturation roll-off near the display gamut. The RGB curve is smooth
+    and matches the curve shown in the controls. All photo/video previews and exports use the same
+    color engine. Previous saved grades can look different with the updated processing.
+  </p>
+  <p>
+    Detected HDR and wide-gamut video are rejected. Convert HDR to SDR Rec.709 first. If color
+    metadata is missing, SDR is assumed and the editor shows a notice. Photo colors are converted by
+    the browser into sRGB; exported photos do not retain original metadata. Light and color
+    adjustments are independent approximations, not Adobe's proprietary algorithms.
+  </p>
+  <p>
+    The primary video track is edited. Additional video tracks and subtitles are omitted; source
+    selected audio tracks are retained. Multi-clip editing, keyframes, masks, RAW, and cloud sync
+    are outside this version.
+  </p>
+  <p>
+    <small
+      >See the project's README.md for architecture, detailed test measurements, and unverified
+      browser/format combinations.</small
+    >
+  </p>
+</html>

@@ -1,0 +1,17 @@
+{
+  "referenceApplication": "Adobe Lightroom",
+  "version": "REPLACE with exact product, version, and Process Version",
+  "colorSpace": "sRGB",
+  "profile": "REPLACE with the exact profile shown in Lightroom",
+  "exportSettings": "JPEG quality 100, sRGB, original dimensions, no output sharpening; record any differences",
+  "cases": [
+    {
+      "name": "chart-contrast-plus75",
+      "split": "development",
+      "source": "../artifacts/color-study/source-development.png",
+      "reference": "REPLACE-WITH-REAL-EXPORT/chart-contrast-plus75.jpg",
+      "referenceSettings": "Reset, Linear point curve, all other edits disabled, Contrast +75",
+      "settings": { "contrast": 75 }
+    }
+  ]
+}
