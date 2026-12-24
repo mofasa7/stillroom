@@ -52,7 +52,7 @@ Processing order:
 
 Photo preview, video preview, PNG/JPEG export and MP4/WebM export share this renderer. Photo export now uses the same explicit sRGB staging as preview. All shader arithmetic is highp floating point with no intermediate 8-bit grading passes. Input/output remain 8-bit SDR; this does not add RAW recovery, HDR, or spatial highlight/shadow processing. Neutral is pixel-identical in tested charts. Nonlinear grading at a smaller preview size can differ from downsampling a full-resolution export.
 
-See [research, algorithm details and limitations](color-pipeline.md), [how to export real Lightroom references](lightroom-calibration.md), and [measured color results](color-results.md). **No Lightroom output has been used for calibration yet.** These are independently justified artifact reductions, not a measured Lightroom match. Saved grades from the previous engine may look different, particularly Tint (its direction was corrected), contrast, curves and color intensity.
+See [research, algorithm details and limitations](color-pipeline.md), [how to export real Lightroom references](lightroom-calibration.md), and [measured color results](color-results.md). The initial AI-assisted exploration used 12 original/edited photograph pairs and their settings. The automated results linked here measure independent artifact reductions within Stillroom; a measured Lightroom match remains unverified. Saved grades from the previous engine may look different, particularly Tint (its direction was corrected), contrast, curves and color intensity.
 
 Run `npm test -- tests/color-pipeline.spec.ts` to regenerate `artifacts/color-study/index.html`, sources and metrics. To compare actual reference exports later: `npm run compare:reference -- manifest.json`.
 

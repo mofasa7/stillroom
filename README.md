@@ -6,9 +6,13 @@ A local-first photo and video color-grading editor built for the browser. Explor
 
 ## Why I built it
 
-I wanted to understand how familiar photographic adjustments change an image, then turn that understanding into an editor of my own. The project began with an **AI-assisted black-box reverse-engineering approach** — reasoning backward from original and edited images, together with the adjustment settings, to form hypotheses about the transformations behind the visual result.
+I was frustrated by the recurring cost of Adobe Lightroom, particularly the subscription I needed for my video-editing workflow. I wanted a practical photo and video grading tool of my own, and an opportunity to understand how familiar editing controls transform an image.
 
-AI helped me explore those hypotheses and develop an independent implementation. This investigation led to experiments with exposure, tonal response, white balance, color mixing, curves and gamut handling. The repository includes controlled image tests and a reference-comparison workflow for checking those ideas against known exports. A measured match to Lightroom remains future validation work.
+I began with **AI-assisted black-box reverse engineering**, using **12 original photographs, 12 edited versions and the adjustment settings for each pair**. I asked AI to reason backward from those visual changes and settings, form hypotheses about the underlying transformations, and help develop an independent implementation.
+
+Those **12 paired examples** provided a starting point, but the limited data was insufficient for a close match to Lightroom. The resulting adjustments remain approximate, and systematic validation against Lightroom exports is still pending.
+
+I eventually stopped pursuing a close match and focused on the photo and video adjustments I personally needed. The result became Stillroom — a local-first editor that lets me grade my own media without relying on an ongoing editing subscription.
 
 ## What I worked on
 

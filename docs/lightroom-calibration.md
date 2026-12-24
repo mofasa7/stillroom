@@ -1,6 +1,6 @@
 # Real Lightroom comparisons: what to export
 
-We have **no Lightroom reference outputs yet**. The generated report compares old and new Stillroom only. This recipe is for measuring the remaining difference, not for asserting identical algorithms.
+The initial AI-assisted exploration used 12 original/edited photograph pairs and their adjustment settings, as described in the project README. The generated automated report compares old and new Stillroom only. This recipe describes the controlled reference exports needed to measure Lightroom differences systematically.
 
 ## A small first batch
 

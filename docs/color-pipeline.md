@@ -1,6 +1,6 @@
 # Stillroom color pipeline: evidence and limits
 
-Updated 2026-11-04. This is an independent SDR implementation. **No actual Lightroom reference exports have been supplied or used. There is no measured Lightroom error score yet.** Existing slider numbers and saved grades will render differently after this update, especially Tint, contrast, saturation, mixer lightness, and curves.
+Updated 2026-11-04. This is an independent SDR implementation. **The initial exploration used 12 original/edited photograph pairs and their settings. The automated study documented here compares Stillroom versions, and a measured Lightroom error score remains pending.** Existing slider numbers and saved grades will render differently after this update, especially Tint, contrast, saturation, mixer lightness, and curves.
 
 ## What the evidence supports
 
